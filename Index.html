@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Yamaluxe Apartments</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0; padding: 0;
+      background: #f9f9f9;
+      color: #333;
+      line-height: 1.6;
+    }
+    header {
+      background: #2c3e50;
+      color: white;
+      text-align: center;
+      padding: 1.5rem;
+    }
+    header h1 { margin: 0; }
+    section {
+      padding: 1.5rem;
+      background: white;
+      margin: 1rem;
+      border-radius: 10px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+    h2 { color: #2c3e50; }
+    .btn {
+      display: block;
+      text-align: center;
+      margin: 0.5rem 0;
+      padding: 0.8rem;
+      border-radius: 8px;
+      text-decoration: none;
+      font-weight: bold;
+      background: #27ae60;
+      color: white;
+    }
+    .btn:hover { background: #219150; }
+    .lang-switch {
+      margin-top: 10px;
+    }
+    .lang-switch button {
+      margin: 0 5px;
+      padding: 6px 12px;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+      font-weight: bold;
+    }
+    .ro { background: #2980b9; color: white; }
+    .en { background: #8e44ad; color: white; }
+    footer {
+      text-align: center;
+      font-size: 0.9rem;
+      color: #777;
+      padding: 1rem;
+    }
+  </style>
+  <script>
+    function switchLang(lang) {
+      document.querySelectorAll("[data-ro]").forEach(el => {
+        el.textContent = el.getAttribute("data-" + lang);
+      });
+    }
+  </script>
+</head>
+<body>
+
+  <header>
+    <h1 data-ro="🏠 Yamaluxe Apartments" data-en="🏠 Yamaluxe Apartments">🏠 Yamaluxe Apartments</h1>
+    <p data-ro="Bine ai venit!" data-en="Welcome!">Bine ai venit!</p>
+    <a href="https://wa.me/40XXXXXXXXX" class="btn" data-ro="📞 Contact pe WhatsApp" data-en="📞 Contact on WhatsApp">📞 Contact pe WhatsApp</a>
+    <div class="lang-switch">
+      <button class="ro" onclick="switchLang('ro')">RO</button>
+      <button class="en" onclick="switchLang('en')">EN</button>
+    </div>
+  </header>
+
+  <section>
+    <h2 data-ro="🔑 Informații esențiale" data-en="🔑 Essential Info">🔑 Informații esențiale</h2>
+    <p><strong>WiFi:</strong> NumeRetea</p>
+    <p><strong data-ro="Parolă:" data-en="Password:">Parolă:</strong> parola123</p>
+    <p><strong data-ro="Check-in:" data-en="Check-in:">Check-in:</strong> de la 14:00</p>
+    <p><strong data-ro="Check-out:" data-en="Check-out:">Check-out:</strong> până la 11:00</p>
+    <a href="https://maps.google.com/?q=locatia+apartamentului" class="btn" data-ro="📍 Deschide în Google Maps" data-en="📍 Open in Google Maps">📍 Deschide în Google Maps</a>
+  </section>
+
+  <section>
+    <h2 data-ro="📜 Regulile casei" data-en="📜 House Rules">📜 Regulile casei</h2>
+    <ul>
+      <li data-ro="Fumatul interzis în interior." data-en="No smoking inside.">Fumatul interzis în interior.</li>
+      <li data-ro="Animalele de companie nu sunt permise." data-en="No pets allowed.">Animalele de companie nu sunt permise.</li>
+      <li data-ro="Respectați liniștea între 22:00 - 08:00." data-en="Quiet hours between 22:00 - 08:00.">Respectați liniștea între 22:00 - 08:00.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2 data-ro="🍽️ Recomandări" data-en="🍽️ Recommendations">🍽️ Recomandări</h2>
+    <p><strong data-ro="Restaurant:" data-en="Restaurant:">Restaurant:</strong> La Bunica</p>
+    <p><strong data-ro="Cafenea:" data-en="Cafe:">Cafenea:</strong> Coffee Spot</p>
+    <p><strong data-ro="Atracție turistică:" data-en="Tourist attraction:">Atracție turistică:</strong> Muzeul de Artă</p>
+  </section>
+
+  <section>
+    <h2 data-ro="💳 Servicii extra" data-en="💳 Extra Services">💳 Servicii extra</h2>
+    <ul>
+      <li data-ro="Late check-out – 50 RON" data-en="Late check-out – 50 RON">Late check-out – 50 RON</li>
+      <li data-ro="Curățenie suplimentară – 100 RON" data-en="Extra cleaning – 100 RON">Curățenie suplimentară – 100 RON</li>
+      <li data-ro="Transfer la aeroport – la cerere" data-en="Airport transfer – on request">Transfer la aeroport – la cerere</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2 data-ro="⭐ Feedback" data-en="⭐ Feedback">⭐ Feedback</h2>
+    <a href="https://g.page/r/xxxxxxxx" class="btn" data-ro="Lasă o recenzie pe Google" data-en="Leave a Google review">Lasă o recenzie pe Google</a>
+    <a href="mailto:rezervari@yamaluxe.ro" class="btn" data-ro="Trimite feedback pe email" data-en="Send feedback by email">Trimite feedback pe email</a>
+  </section>
+
+  <section>
+    <h2 data-ro="📅 Rezervă direct" data-en="📅 Book Direct">📅 Rezervă direct</h2>
+    <p data-ro="Rezervă direct la noi și primești -10% reducere la următoarea ședere!" data-en="Book directly with us and get -10% off your next stay!">Rezervă direct la noi și primești -10% reducere la următoarea ședere!</p>
+    <a href="https://wa.me/40XXXXXXXXX" class="btn" data-ro="📲 Rezervă pe WhatsApp" data-en="📲 Book on WhatsApp">📲 Rezervă pe WhatsApp</a>
+  </section>
+
+  <footer>
+    <p>© 2025 S.C. YAMALUXE APARTMENTS SRL</p>
+  </footer>
+
+</body>
+</html>
